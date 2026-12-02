@@ -1,0 +1,71 @@
+{
+ "id": "w312",
+ "repo": "saigotakamoribokuseki",
+ "repository": "https://github.com/boku-kai/saigotakamoribokuseki",
+ "title": "西郷隆盛墨跡",
+ "writer": "西郷隆盛",
+ "script": "",
+ "era": "幕末・明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/11899479",
+   "title": "〔西郷隆盛墨跡（複製）〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11899479",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11899479/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11899479/images/001.jpg",
+     "thumb": "ndl/11899479/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/11899479/R0000001",
+     "width": 6626,
+     "height": 9218,
+     "rect": [
+      230,
+      280,
+      6150,
+      8230
+     ]
+    },
+    {
+     "file": "ndl/11899479/images/002.jpg",
+     "thumb": "ndl/11899479/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/11899479/R0000002",
+     "width": 6626,
+     "height": 9218,
+     "rect": [
+      200,
+      0,
+      6200,
+      8500
+     ]
+    },
+    {
+     "file": "ndl/11899479/images/003.jpg",
+     "thumb": "ndl/11899479/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/11899479/R0000003",
+     "width": 6626,
+     "height": 9218,
+     "rect": [
+      230,
+      0,
+      6170,
+      7700
+     ]
+    }
+   ]
+  }
+ ]
+}
